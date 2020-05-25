@@ -8,6 +8,6 @@ just like any other JavaScript file.
 ## Method #2 - Building it yourself
 Building score.js isn't designed to be difficult for anybody, and as a result, it should be pretty easy to do. To get started with building your own score.js implementation or version or whatever you'd like to call it, you should first clone or download this repository. From there, you should download score.js's [build tools](https://github.com/Wobblyyyy/buildTools/releases) if you don't already have it. After you've downloaded the latest version of `buildTools.jar`, place it in the same folder as the directory /src/ - meaning NOT inside of source, but at the same level as it - and open some form of terminal (Command Prompt for Windows, Terminal for most Linux distros) and run the jarfile with:
 ```
-java -jar buildTools.jar`
+java -jar buildTools.jar
 ```
 There's a couple optional flags when building score.js, which are detailed in the main readme of this repository, as well as the main readme of buildTools' repository.
